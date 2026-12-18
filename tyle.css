@@ -1,0 +1,18 @@
+/* Mise en forme de la mini-application */
+body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 30px; }
+.container { max-width: 800px; margin: 0 auto; background: #fff; border: 1px solid #ddd; }
+.form-box { max-width: 420px; padding: 20px; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #007bbd; color: #fff; padding: 12px; text-align: left; }
+td { padding: 12px; border-bottom: 1px solid #e3e3e3; }
+.footer-info { display: flex; justify-content: space-between; background: #eee; padding: 10px 12px; font-size: 14px; }
+.buttons { padding: 15px; text-align: right; }
+.btn { display: inline-block; padding: 8px 12px; border: none; color: #fff; font-weight: bold; font-size: 13px; text-decoration: none; cursor: pointer; }
+.btn-gold { background: #b8860b; }
+.btn-red { background: #f00; }
+.btn-black { background: #000; }
+.btn-green { background: #00b300; }
+.btn-gray { background: #777; }
+label { display: inline-block; min-width: 70px; }
+input { padding: 5px; }
+pre { background: #f0f0f0; padding: 10px; overflow: auto; }
